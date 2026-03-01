@@ -1,0 +1,2 @@
+City,Category,Clothing Type,Store Type,Selling Area Size (sq ft),Staff Count,Parking Availability,Month,Price Per Unit,Predicted Quantity Per Customer,timestamp
+,Women,Dresses,Owned,0,0,Available,"['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']",0,0,2025-10-01 22:11:18.626749
